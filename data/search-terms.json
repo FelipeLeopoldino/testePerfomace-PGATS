@@ -1,0 +1,6 @@
+[
+  { "q": "notebook", "category": "Computers", "minPrice": 1000, "maxPrice": 5000 },
+  { "q": "notebook", "category": "Computers", "minPrice": 500, "maxPrice": 5000 },
+  { "q": "notebook", "category": "Computers", "minPrice": 1000, "maxPrice": 5000 },
+  { "q": "notebook", "category": "Computers", "minPrice": 1, "maxPrice": 10000 }
+]

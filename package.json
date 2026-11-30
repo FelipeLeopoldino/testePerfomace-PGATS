@@ -1,0 +1,15 @@
+{
+  "name": "testeperfomace",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test:closed": "k6 run scenarios/closed-model.js",
+    "test:open": "k6 run scenarios/open-model.js",
+    "test:all": "k6 run scenarios/all.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
