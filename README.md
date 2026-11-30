@@ -2,6 +2,8 @@
 
 Projeto modular para a E-commerce Performance Lab API, com dois perfis: carga fechada (VUs) e aberta (iterações por unidade de tempo). Os defaults seguem o README da API: `/status`, `/auth/login`, `/auth/register`, `/products`, `/search/products` e `/cart`.
 
+Este projeto faz parte da matéria de Testes de Performance da pós-graduação em Testes Automatizados (PGATS).
+
 Os testes deste projeto são baseados na API compartilhada pelo professor: [ecommerce_performance_lab_api](https://github.com/tiagotaq/ecommerce_performance_lab_api).
 
 ## Pré-requisitos
