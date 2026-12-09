@@ -30,6 +30,26 @@ npm run test:open
 npm run test:all
 ```
 
+### Gerar dashboard HTML
+
+O k6 pode exportar um dashboard HTML autocontido ao final da execução. Com a pasta `reports` já criada, execute o perfil desejado:
+
+```sh
+K6_WEB_DASHBOARD=true \
+K6_WEB_DASHBOARD_EXPORT=reports/dashboard-fechado.html \
+npm run test:closed
+```
+
+Para gerar o relatório do perfil aberto:
+
+```sh
+K6_WEB_DASHBOARD=true \
+K6_WEB_DASHBOARD_EXPORT=reports/dashboard-aberto.html \
+npm run test:open
+```
+
+Após a execução, abra `reports/dashboard-fechado.html` ou `reports/dashboard-aberto.html` no navegador. Cada arquivo corresponde a uma execução; execute os perfis separadamente para gerar relatórios independentes.
+
 Por padrão, cada cenário dura 50 segundos: ramp-up de 10s, sustentação de 30s e ramp-down de 10s. O perfil aberto inicia em 1 iteração/s e sobe até 2 iterações/s, com 20 VUs pré-alocados e limite de 150 VUs. O threshold padrão de latência é p95 abaixo de 2 segundos; `dropped_iterations` continua exigindo zero iterações descartadas. Para ajustar os parâmetros, passe valores como `k6 run -e MAX_VUS=50 -e RAMP_UP=5s -e HOLD=20s -e RAMP_DOWN=5s scenarios/closed-model.js` ou `k6 run -e TARGET_RATE=5 -e PRE_ALLOCATED_VUS=30 scenarios/open-model.js`.
 
 ## Onde cada conceito é usado
